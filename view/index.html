@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>星轨 2026 · 我的 AI 年度报告</title>
+<style>/*INLINE_CSS*/</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0C21 16 24 19 40 20 24 21 21 24 20 40 19 24 16 21 0 20 16 19 19 16 20 0Z"/></symbol>
+<symbol id="logo" viewBox="0 0 42 42"><g stroke="currentColor" stroke-width="1.4" fill="none" transform="rotate(-34 21 21)"><ellipse cx="21" cy="21" rx="20" ry="8"/><ellipse cx="21" cy="21" rx="20" ry="14"/><circle cx="21" cy="21" r="19.5"/></g><path fill="currentColor" d="M31 0Q32 9 41 10Q32 11 31 20Q30 11 21 10Q30 9 31 0Z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.55"><ellipse cx="12" cy="5.7" rx="8.1" ry="3.55"/><path d="M3.9 5.7v12.5c0 4.8 16.2 4.8 16.2 0V5.7M3.9 12c0 4.6 16.2 4.6 16.2 0"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" stroke="currentColor" stroke-width="1.55"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5" stroke="currentColor" fill="none" stroke-width="1.65"/></symbol>
+</svg>
+<div id="app">
+<header>
+  <button id="home" aria-label="回到年报首页"><svg><use href="#logo"/></svg><b>星轨</b><span>AI YEARBOOK</span></button>
+  <nav aria-label="年报章节" id="tabs"></nav>
+  <button id="sourceBtn"><svg><use href="#db"/></svg>数据来源 <span id="scope"></span></button>
+</header>
+<main id="stage" tabindex="-1"></main>
+<footer>
+  <span class="local"><i></i><span id="localLabel">本机离线</span><em></em><span id="to"></span></span>
+  <div class="step"><span id="mark"></span><div id="track"></div><span>05</span></div>
+  <div id="moves"><button id="prev" aria-label="上一幕"><svg><use href="#arr"/></svg></button>
+  <button id="next"></button></div>
+</footer>
+</div>
+<dialog id="sources" aria-labelledby="sourceTitle"></dialog>
+<dialog id="enlarge" aria-label="放大预览海报"><img alt="年度海报大图"><button id="reduce" aria-label="关闭大图"><svg><use href="#close"/></svg></button></dialog>
+<div role="status" id="tip"></div>
+<script type="application/json" id="archive"><!--DATA--></script>
+<script>/*INLINE_JS*/</script>
+</body>
+</html>

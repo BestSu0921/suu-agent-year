@@ -1,0 +1,9 @@
+{
+  "name": "suu-agent-year",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.5.0" },
+  "scripts": { "start": "node build.mjs", "test": "node --test test/*.test.mjs" }
+}

@@ -2,6 +2,8 @@
 
 纯本地、零上传、零依赖的 AI 年度用量报告工具。统计你这台电脑上今年用过的各家 AI 编程工具，一键生成可点读的离线网页、两张手机海报和一条 29 秒带配乐竖屏短片。
 
+> **在线体验（合成数据，不扫描本机）**：https://bestsu0921.github.io/suu-agent-year/
+
 ## 复制一句话，让本机 AI 直接生成
 
 把下面这段提示词复制发给**你电脑上能执行命令的 AI 助手**即可——无论是 **Claude Code、Codex、Cursor、Antigravity**，还是国内常用的 **WorkBuddy、DeepSeek Harness、ZCode、Kimi CLI、Qwen Code、Trae、CodeBuddy** 都能直接跑：
@@ -30,7 +32,7 @@
 
 ## 先看示例 / 手动运行
 
-- **免扫描试玩**：双击 [示例.html](示例.html)，使用合成数据演示全部页面与三套海报配色，不会读取你的电脑。
+- **在线试玩**：直接打开 [在线示例网页](https://bestsu0921.github.io/suu-agent-year/)，或在下载目录双击 [示例.html](示例.html)（同源 `index.html`）。两者均使用合成数据演示全部页面与三套海报配色，不会读取你的电脑。
 - **手动命令**：拉取或解压本仓库后，在目录里执行：
   - `node build.mjs`：只生成 `output/2026.html`（Windows 也可直接双击 `更新年报.cmd`）
   - `node build.mjs --all`：同时导出年报 + 两张海报 + 29 秒短片
